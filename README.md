@@ -57,6 +57,10 @@ A first test build. Test builds can have bugs.
 
 Open an issue on this project.
 
+## Licence
+
+NOTORYX RECON is released under the MIT licence.
+
 APRS is a registered trademark of Bob Bruninga. NOTORYX RECON is an independent app.
 
 ---
