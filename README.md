@@ -9,6 +9,10 @@ Downloads for NOTORYX RECON, an offline APRS toolkit. Paste raw APRS frames in T
 - **Packet inspector:** every packet opens into labelled fields, such as latitude, longitude, symbol and comment, or temperature, wind, humidity and pressure. The raw frame is shown underneath and can be copied.
 - **Station list:** every station heard in the session with its packet count and main packet type. Sort by name, count or type, and tap a station to see only its packets.
 - **Session summary:** totals for frames, stations, positions, messages and weather reports, with the full packet list below.
+- **Packet search:** search the packet list by callsign, path or text, and filter it by packet type.
+- **Saved sessions:** the session stays on the device when you close the app. You can restore the session from before your last import.
+- **Move a session:** copy a session backup as text, then paste it into RECON on another device. The backup is checked in full before anything is saved.
+- **Station profiles:** save your own callsigns with an SSID and a label, and choose which one is active.
 
 ## Screenshots
 
@@ -18,12 +22,16 @@ Downloads for NOTORYX RECON, an offline APRS toolkit. Paste raw APRS frames in T
 | A decoded session | Paste frames and decode | All packets |
 | <img src="https://meshmayhem.org/shots/notoryx-recon/position.jpg" width="240" alt="A position packet with its fields"> | <img src="https://meshmayhem.org/shots/notoryx-recon/weather.jpg" width="240" alt="A weather packet with its fields"> | <img src="https://meshmayhem.org/shots/notoryx-recon/stations.jpg" width="240" alt="The station list with packet counts"> |
 | A position packet | A weather packet | Stations heard |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/search.jpg" width="240" alt="Searching the packet list for a word"> | <img src="https://meshmayhem.org/shots/notoryx-recon/saved-session.jpg" width="240" alt="The saved session screen with backup and import"> | <img src="https://meshmayhem.org/shots/notoryx-recon/profiles.jpg" width="240" alt="Station profiles with one active callsign"> |
+| Packet search | Saved session and backups | Station profiles |
 
 The screenshots are rendered from the real screens with made up sample frames (N0CALL).
 
 ## Latest
 
-**[0.1.0 test 1](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.1)** (2026-12-04, test build): the first test build.
+**[0.1.0 test 2](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.2)** (2026-12-13, test build): saved sessions, session backup and import, packet search and station profiles. It installs over test 1.
+
+Earlier: [0.1.0 test 1](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.1) (2026-12-04), the first test build.
 
 All releases: [Releases](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases).
 
@@ -47,11 +55,11 @@ On Android you install the APK yourself (sideloading). The [install guide](https
 
 ## Status
 
-A first test build. Test builds can have bugs.
+An early test build. Test builds can have bugs.
 
-- **Checked:** the Android build was installed and opened on one phone. The decoders are covered by automated tests.
+- **Checked:** the Android build was installed over test 1 on one phone, and import, packet search, station profiles, session backup and import, and restoring a session were all tried there. The decoders and the session store are covered by automated tests.
 - **Not checked yet:** the Linux build has not been run on a Linux computer.
-- **Not built yet:** opening a saved log file (frames are pasted in for now), and saving a session. A session is gone when you close the app.
+- **Not built yet:** opening a saved log file (frames are pasted in for now) and live reception from a radio.
 
 ## Problems or ideas
 
