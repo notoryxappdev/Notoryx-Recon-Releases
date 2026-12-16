@@ -5,7 +5,7 @@
 Downloads for NOTORYX RECON, an APRS toolkit. Listen live to APRS packets from the internet, or paste raw APRS frames in TNC2 text form, and RECON decodes them on your device. No radio and no account are needed. RECON only listens: it never transmits and never sends your position.
 
 - **Listen live:** give a place and a radius and tap Start listening. Packets from the APRS internet service (APRS-IS) appear as they arrive, newest first. You do not need a callsign: a listener name is filled in for you.
-- **The connection state in plain words:** Not connected, Connecting, Receiving or Connection lost. A lost connection shows the reason and a countdown to the next try, and RECON keeps trying by itself.
+- **The connection state in plain words:** Not connected, Connecting, Receiving or Connection lost. A lost connection shows the reason and a countdown to the next try. RECON keeps trying by itself, and reconnects within seconds once the internet is back.
 - **Nothing dropped without a word:** lines that could not be read are counted and shown with the reason, and a quiet area is explained.
 - **Paste and decode:** paste TNC2 frames, one per line, and tap Decode. RECON counts the frames and stations before you open the session. This works with no internet connection.
 - **The common packet types:** position (plain, compressed and Mic-E), message, status, weather, telemetry, object and station capability packets.
@@ -34,9 +34,9 @@ The screenshots are rendered from the real screens with made up sample frames (N
 
 ## Latest
 
-**[0.1.0 test 3](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.3)** (2026-12-14, test build): listening live to APRS packets from the internet, the connection state in plain words, more packet types, and five fixes from test 2. It installs over test 1 and test 2.
+**[0.1.0 test 4](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.4)** (2026-12-16, test build): listening live recovers within seconds when the internet comes back, says "No internet connection." in plain words, and shows a true packet rate. It installs over the earlier test builds.
 
-Earlier: [0.1.0 test 2](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.2) (2026-12-13): saved sessions, session backup and import, packet search and station profiles. [0.1.0 test 1](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.1) (2026-12-04), the first test build.
+Earlier: [0.1.0 test 3](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.3) (2026-12-14): listening live to APRS packets from the internet, the connection state in plain words and more packet types. [0.1.0 test 2](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.2) (2026-12-13): saved sessions, session backup and import, packet search and station profiles. [0.1.0 test 1](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases/v0.1.0-test.1) (2026-12-04), the first test build.
 
 All releases: [Releases](https://gitlab.com/notoryx1/notoryx-recon-releases/-/releases).
 
@@ -71,8 +71,8 @@ To paste frames:
 
 An early test build. Test builds can have bugs.
 
-- **Checked:** the Android build was installed on one phone on Wi-Fi, and listening live, a quiet area, a busy area, the packet inspector, Stop, Keep and restarting the app were all tried there on the real network. The decoders, the connection handling and the session store are covered by automated tests.
-- **Not checked yet:** the network dropping on a phone, listening for hours, and the Linux build, which has not been run on a Linux computer.
+- **Checked:** the Android build was installed on one phone on Wi-Fi, and listening live, a quiet area, a busy area, the packet inspector, Stop, Keep and restarting the app were all tried there on the real network. The network dropping was tried there too: with Wi-Fi switched off and on again, test 4 was receiving again about 8 seconds after it came back (about 52 seconds on test 3, one run each). The decoders, the connection handling and the session store are covered by automated tests.
+- **Not checked yet:** switching between Wi-Fi and mobile data, listening for hours, and the Linux build, which has not been run on a Linux computer.
 - **Good to know:** listening live needs an internet connection and runs while the Live screen is open. Test 2 cannot open a session that holds packets from internet only senders; it leaves the session alone, and test 3 opens it again.
 - **Not built yet:** connecting to a radio or TNC, listening in the background, a map, and opening a saved log file (frames are pasted in for now). RECON does not transmit.
 
