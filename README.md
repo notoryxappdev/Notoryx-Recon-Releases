@@ -1,93 +1,112 @@
-# NOTORYX-RECON-Releases
+<img src="https://meshmayhem.org/brand/notoryx/icons/notoryx-recon.png" width="128" alt="NOTORYX RECON icon">
 
-Releases for NOTORYX RECON
+# NOTORYX RECON releases
 
-## Getting started
+Downloads for NOTORYX RECON, an APRS toolkit. Listen live to APRS packets from the internet, or paste raw APRS frames in TNC2 text form, and RECON decodes them on your device. No radio and no account are needed for that. RECON only listens: it never transmits and never sends your position.
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+- **Listen live:** give a place and a radius and tap Start listening. Packets from the APRS internet service (APRS-IS) appear as they arrive, newest first. You do not need a callsign: a listener name is filled in for you.
+- **The connection state in plain words:** Not connected, Connecting, Receiving or Connection lost. A lost connection shows the reason and a countdown to the next try. RECON keeps trying by itself, and reconnects within seconds once the internet is back.
+- **Nothing dropped without a word:** lines that could not be read are counted and shown with the reason, and a quiet area is explained.
+- **Paste and decode:** paste TNC2 frames, one per line, and tap Decode. RECON counts the frames and stations before you open the session. This works with no internet connection.
+- **The common packet types:** position (plain, compressed and Mic-E), message, status, weather, telemetry, object and station capability packets.
+- **Packet inspector:** every packet opens into labelled fields, such as latitude, longitude, symbol and comment, or temperature, wind, humidity and pressure. The raw frame is shown underneath and can be copied.
+- **Station list:** every station heard in the session with its packet count and main packet type. Sort by name, count or type, and tap a station to see only its packets.
+- **Session summary:** totals for frames, stations, positions, messages and weather reports, with the full packet list below.
+- **Packet search:** search the packet list by callsign, path or text, and filter it by packet type.
+- **Replay:** play back the positions in a session on a plain drawing, with no map or internet needed. Play, pause, step, change the speed or drag to any point.
+- **What stood out:** RECON points out stations worth a closer look, such as ones heard far more often than the rest or positions that jump further than a station could travel, and says why in plain words. A flag is a pointer to look closer, not proof of anything.
+- **My stations:** mark your own callsigns as yours and they are left out of reviews.
+- **A demo session:** try every screen with made up stations before you have packets of your own.
+- **Saved sessions:** the session stays on the device when you close the app. You can restore the session from before your last import.
+- **Move a session:** copy a session backup as text, then paste it into RECON on another device. The backup is checked in full before anything is saved.
+- **Station profiles:** save your own callsigns with an SSID and a label, and choose which one is active.
+- **Wardrive (new in test 6, not yet tried with a real tracker):** drive around with your LoRa APRS tracker and see where its beacons were heard. The tracker sends its own beacons. RECON listens to it over Bluetooth and to the internet for iGates, and never sends anything to the tracker. Drives are saved on the device, can carry a note, can be copied as CSV or GPX, and two drives can be compared.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## Screenshots
 
-## Add your files
+| | | |
+|---|---|---|
+| <img src="https://meshmayhem.org/shots/notoryx-recon/session.jpg" width="240" alt="A decoded session with totals and the packet list"> | <img src="https://meshmayhem.org/shots/notoryx-recon/import.jpg" width="240" alt="Pasting TNC2 frames and decoding them"> | <img src="https://meshmayhem.org/shots/notoryx-recon/packets.jpg" width="240" alt="Every packet with its type and a summary"> |
+| A decoded session | Paste frames and decode | All packets |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/position.jpg" width="240" alt="A position packet with its fields"> | <img src="https://meshmayhem.org/shots/notoryx-recon/weather.jpg" width="240" alt="A weather packet with its fields"> | <img src="https://meshmayhem.org/shots/notoryx-recon/stations.jpg" width="240" alt="The station list with packet counts"> |
+| A position packet | A weather packet | Stations heard |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/search.jpg" width="240" alt="Searching the packet list for a word"> | <img src="https://meshmayhem.org/shots/notoryx-recon/saved-session.jpg" width="240" alt="The saved session screen with backup and import"> | <img src="https://meshmayhem.org/shots/notoryx-recon/profiles.jpg" width="240" alt="Station profiles with one active callsign"> |
+| Packet search | Saved session and backups | Station profiles |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/live.jpg" width="240" alt="Live packets arriving, with counts and the connection state"> | <img src="https://meshmayhem.org/shots/notoryx-recon/live-setup.jpg" width="240" alt="The Live setup form with a listener name and an area"> | <img src="https://meshmayhem.org/shots/notoryx-recon/live-lost.jpg" width="240" alt="A lost connection with the reason and the next try"> |
+| Listening live | Live setup | A lost connection |
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+The screenshots are rendered from the real screens with made up sample frames (N0CALL). They were taken before replay and wardriving were added, so those screens are not shown yet.
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/Notoryx/NOTORYX-RECON-Releases.git
-git branch -M main
-git push -uf origin main
-```
+## Latest
 
-## Integrate with your tools
+**[0.1.0 test 6](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.6)** (2026-12-24, test build): wardriving for LoRa APRS trackers, with saved drives, drive notes, farthest heard and comparing two drives. Wardriving has not been tried with a real tracker yet. It installs over the earlier test builds and keeps your data.
 
-* [Set up project integrations](https://gitlab.com/Notoryx/NOTORYX-RECON-Releases/-/settings/integrations)
+Earlier:
 
-## Collaborate with your team
+- [0.1.0 test 5](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.5) (2026-12-21): replay, What stood out, My stations and a demo session.
+- [0.1.0 test 4](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.4) (2026-12-16): listening live recovers within seconds when the internet comes back.
+- [0.1.0 test 3](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.3) (2026-12-14): listening live to APRS packets from the internet, the connection state in plain words and more packet types.
+- [0.1.0 test 2](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.2) (2026-12-13): saved sessions, session backup and import, packet search and station profiles.
+- [0.1.0 test 1](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases/tag/v0.1.0-test.1) (2026-12-04): the first test build.
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+All releases: [Releases](https://github.com/notoryxappdev/Notoryx-Recon-Releases/releases).
 
-## Test and Deploy
+## Which file
 
-Use the built-in continuous integration in GitLab.
+| File | For |
+|---|---|
+| `NOTORYX-RECON-<version>-android-arm64.apk` | Android phones (most people want this one) |
+| `NOTORYX-RECON-<version>-android.apk` | Android, all processor types |
+| `NOTORYX-RECON-<version>-linux-x64.tar.gz` | Linux on a PC. Unpack it and run `notoryx_recon` |
+| `SHA256SUMS` | Checksums for every file |
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+On Android you install the APK yourself (sideloading). The [install guide](https://meshmayhem.org/install/#android) walks through it and shows how to check the SHA-256 first.
 
-***
+## How to try it
 
-# Editing this README
+To listen live:
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+1. Open RECON and tap the **Listen live** button at the top.
+2. Type a latitude, a longitude and a radius in km. West and south are negative.
+3. Tap **Start listening**. Tap any packet to see its fields.
+4. Tap **Stop**, then **Keep** to add what you heard to your session.
 
-## Suggestions for a good README
+To paste frames:
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+1. Open RECON and tap **+**.
+2. Paste one or more TNC2 frames, one per line. For example: `N0CALL-9>APRS,WIDE1-1:=4903.50N/07201.75W>En route`
+3. Tap **Decode**, then **Open Session**.
+4. Tap any packet to see its fields, or open **Stations** to see who was heard.
 
-## Name
-Choose a self-explaining name for your project.
+To record a drive (Android, needs a LoRa APRS tracker and an amateur radio licence):
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+1. On the tracker, turn Bluetooth on in BLE mode with KISS, and turn its own APRS-IS off. Close any other app connected to it.
+2. Open RECON, open the menu at the top right and pick **Wardrive**.
+3. Type your tracker's callsign exactly as the tracker sends it, with its SSID, such as `MYCALL-9`.
+4. Tap **Find my tracker**, then tap the tracker to start the drive. Keep RECON open: it does not record in the background.
+5. Do not use the phone while driving. Tap **End drive** when you are parked. The drive is under the saved drives button at the top of the Wardrive screen.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## Status
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+An early test build. Test builds can have bugs.
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+- **Checked:** the Android build was installed on one phone on Wi-Fi, and listening live, a quiet area, a busy area, the packet inspector, Stop, Keep and restarting the app were all tried there on the real network. The network dropping was tried there too: with Wi-Fi switched off and on again, test 4 was receiving again about 8 seconds after it came back (about 52 seconds on test 3, one run each). Replay, What stood out, My stations and the demo session were tried on the same phone with a saved session of 83 packets. Test 6 installs over the earlier builds there, keeps the saved session and shows the Wardrive screen. The decoders, the connection handling, the session store, the review rules and the wardriving rules are covered by automated tests.
+- **Not checked yet:** a drive with a real tracker, switching between Wi-Fi and mobile data, listening for hours, and the Linux build, which has not been run on a Linux computer.
+- **Good to know about wardriving:** the tracker has to pass its own beacons to the phone over Bluetooth, and not every tracker firmware does that. If a drive shows no beacons at all, that is the likely reason. A beacon that reaches an iGate shows your callsign and position on public APRS sites. iGate results that arrive while the phone has no internet are not filled in later; those beacons show as not known, never as not heard.
+- **Good to know:** listening live needs an internet connection and runs while the Live screen is open. Test 2 cannot open a session that holds packets from internet only senders; it leaves the session alone, and test 3 and later open it again.
+- **Not built yet:** connecting to other radios or TNCs, listening or recording in the background, a street map, and opening a saved log file (frames are pasted in for now). RECON does not transmit.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## Problems or ideas
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+Open an issue on this project.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Licence
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+NOTORYX RECON is released under the MIT licence.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Wardrive is based on LoRa APRS Wardriver, MIT License, Copyright (c) 2026 K2GIA and LoRaAPRSWarDriver contributors: https://github.com/charlessomogyi-eng/loraaprs-wardriver
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+APRS is a registered trademark of Bob Bruninga. NOTORYX RECON is an independent app.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+---
+🛠️ AI-assisted: built with Anthropic's Claude, directed and reviewed by a human maintainer. Checked by automated tests and CI; review before relying on it.
