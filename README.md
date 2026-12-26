@@ -34,8 +34,12 @@ Downloads for NOTORYX RECON, an APRS toolkit. Listen live to APRS packets from t
 | Packet search | Saved session and backups | Station profiles |
 | <img src="https://meshmayhem.org/shots/notoryx-recon/live.jpg" width="240" alt="Live packets arriving, with counts and the connection state"> | <img src="https://meshmayhem.org/shots/notoryx-recon/live-setup.jpg" width="240" alt="The Live setup form with a listener name and an area"> | <img src="https://meshmayhem.org/shots/notoryx-recon/live-lost.jpg" width="240" alt="A lost connection with the reason and the next try"> |
 | Listening live | Live setup | A lost connection |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/replay.jpg" width="240" alt="Replay of a demo session: coloured dots and lines for each station, with play controls below"> | <img src="https://meshmayhem.org/shots/notoryx-recon/what-stood-out.jpg" width="240" alt="What stood out: stations from a demo session, each with the reason it was flagged"> | <img src="https://meshmayhem.org/shots/notoryx-recon/wardrive-setup.jpg" width="240" alt="The Wardrive screen with its notice, a tracker callsign and a found tracker"> |
+| Replay | What stood out | Wardrive setup |
+| <img src="https://meshmayhem.org/shots/notoryx-recon/wardrive-drive.jpg" width="240" alt="A drive under way: beacons as green, red and yellow dots, with heard, not heard and waiting in a list"> | <img src="https://meshmayhem.org/shots/notoryx-recon/wardrive-saved-drive.jpg" width="240" alt="A saved drive with a note, totals, farthest heard and every beacon"> | <img src="https://meshmayhem.org/shots/notoryx-recon/wardrive-compare.jpg" width="240" alt="Two drives compared by distance from one station"> |
+| A drive under way | A saved drive | Compare two drives |
 
-The screenshots are rendered from the real screens with made up sample frames (N0CALL). They were taken before replay and wardriving were added, so those screens are not shown yet.
+The screenshots are rendered from the real screens with made up data, not taken on a phone. Replay and What stood out show the app's demo session. The Wardrive pictures show a made up drive fed in by hand (MYCALL-9): no tracker, GPS or network was used, and wardriving has not been tried with a real tracker yet.
 
 ## Latest
 
