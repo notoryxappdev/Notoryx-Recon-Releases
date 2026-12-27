@@ -62,7 +62,9 @@ All releases: [Releases](https://github.com/notoryxappdev/Notoryx-Recon-Releases
 | `NOTORYX-RECON-<version>-android-arm64.apk` | Android phones (most people want this one) |
 | `NOTORYX-RECON-<version>-android.apk` | Android, all processor types |
 | `NOTORYX-RECON-<version>-linux-x64.tar.gz` | Linux on a PC. Unpack it and run `notoryx_recon` |
-| `SHA256SUMS` | Checksums for every file |
+| `NOTORYX-RECON-<version>-ios-unsigned.ipa` | iPhone, iOS 14 or later. It is not signed, so you sign and install it yourself: see the [iPhone install guide](https://meshmayhem.org/install/#iphone). Test 6 has not been opened on an iPhone yet |
+| `SHA256SUMS` | Checksums for the Android and Linux files |
+| `SHA256SUMS-iOS.txt` | Checksum for the iPhone file |
 
 On Android you install the APK yourself (sideloading). The [install guide](https://meshmayhem.org/install/#android) walks through it and shows how to check the SHA-256 first.
 
