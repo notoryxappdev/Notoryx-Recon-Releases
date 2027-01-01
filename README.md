@@ -106,6 +106,26 @@ An early test build. Test builds can have bugs.
 
 Open an issue on this project.
 
+<!-- disclaimer:start -->
+## Disclaimer
+
+### Radio and monitoring rules
+
+NOTORYX RECON receives and displays signals or data. It only listens: it never transmits and never sends your position. It doesn't grant any right to listen to, record or share what it finds.
+
+- **Listening has rules too:** some countries, and some US federal and state laws, limit intercepting certain transmissions or sharing what you hear. Check the law where you are.
+- **Your tracker does transmit:** in Wardrive, your LoRa APRS tracker sends its own beacons. You need the right license and your own call sign for that.
+
+This is general information, not legal advice.
+
+### Privacy and limits
+
+- **APRS is public, but people are still people.** Packets can show call signs, homes and movements. Don't use RECON to follow or harass anyone, and take personal details out before you share a session.
+- **Your data.** Sessions, station profiles and drives are saved on your device. Listening live connects to an APRS-IS server, which sees your IP address and the area you ask for.
+- **Flags aren't proof.** "What stood out" points at things to look at more closely. Positions and reports can be wrong, old or faked.
+- **Not for emergencies, navigation or life safety.** These are test builds, and wardriving hasn't been tried with a real tracker yet.
+<!-- disclaimer:end -->
+
 ## Licence
 
 NOTORYX RECON is released under the MIT licence.
